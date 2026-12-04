@@ -1,15 +1,6 @@
 {
   "apps": [
     {
-      "package": "com.ituze",
-      "name": "Ituze Apps",
-      "icon": "https://ituzebonheur.vercel.app/images/ituze.png",
-      "installApp": 1,
-      "versionCode": 1,
-      "versionName": "1.0",
-      "apk": "ituzeapps.apk"
-    },
-    {
       "package": "com.ituze.ituze",
       "name": "Ituze",
       "icon": "https://ituzebonheur.vercel.app/images/ituze.png",
