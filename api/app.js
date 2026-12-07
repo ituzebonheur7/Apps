@@ -1,5 +1,5 @@
-const SOURCE = "https://raw.githubusercontent.com/ituzebonheur7/Apps/refs/heads/main/apps.json";
-const RAW_BASE = "https://raw.githubusercontent.com/ituzebonheur7/Apps/main/";
+const SOURCE = "https://ituze-app.vercel.app/backup.json";
+const RAW_BASE = "https://ituze-app.vercel.app";
 const HEADERS = { "User-Agent": "ituze-apps-backend", Accept: "*/*" };
 
 function toVersionCode(version) {
