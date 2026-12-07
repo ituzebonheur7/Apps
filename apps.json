@@ -7,7 +7,7 @@
       "installApp": 1,
       "versionCode": 1,
       "versionName": "8.4.2",
-      "apk": "ituze.apk"
+      "apk": "https://ituze-app.vercel.app/ituze.apk"
     },
     {
       "package": "com.ituze.webapp",
@@ -16,7 +16,7 @@
       "installApp": 1,
       "versionCode": 1,
       "versionName": "1.0",
-      "apk": "webapp.apk"
+      "apk": "https://ituze-app.vercel.app/webapp.apk"
     }
   ]
 }
