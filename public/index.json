@@ -1,0 +1,50 @@
+{
+  "apps": [
+    {
+      "package": "com.ituze.ituze",
+      "name": "Ituze",
+      "icon": "https://ituzebonheur.vercel.app/images/ituze.png",
+      "installApp": 1,
+      "versionCode": 1,
+      "versionName": "8.4.2",
+      "apk": "ituze.apk"
+    },
+    {
+      "package": "com.ituze.webapp",
+      "name": "webapp",
+      "icon": "https://ituzebonheur.vercel.app/images/ituze.png",
+      "installApp": 1,
+      "versionCode": 1,
+      "versionName": "1.0.0",
+      "apk": "webapp.apk"
+    },
+    {
+      "package": "io.github.samolego.canta",
+      "name": "Canta",
+      "icon": "https://raw.githubusercontent.com/samolego/Canta/main/fastlane/metadata/android/en-US/images/icon.png",
+      "installApp": 1,
+      "github": "https://github.com/samolego/Canta/releases/latest"
+    },
+    {
+      "package": "moe.shizuku.privileged.api",
+      "name": "Shizuku",
+      "icon": "https://raw.githubusercontent.com/RikkaApps/Shizuku/master/manager/src/main/ic_launcher-playstore.png",
+      "installApp": 1,
+      "github": "https://github.com/RikkaApps/Shizuku/releases/latest"
+    },
+    {
+      "package": "com.github.justshivv.opentune",
+      "name": "OpenTune",
+      "icon": "https://raw.githubusercontent.com/justshivv/Opentune/main/app/src/main/ic_launcher-playstore.png",
+      "installApp": 1,
+      "github": "https://github.com/justshivv/Opentune/releases/latest"
+    },
+    {
+      "package": "com.wstxda.toolkit",
+      "name": "Toolkit Tiles",
+      "icon": "https://raw.githubusercontent.com/WSTxda/Toolkit-Tiles/main/app/src/main/ic_launcher-playstore.png",
+      "installApp": 1,
+      "github": "https://github.com/WSTxda/Toolkit-Tiles/releases/latest"
+    }
+  ]
+}
