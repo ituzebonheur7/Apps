@@ -1,7 +1,9 @@
 {
-  "functions": {
-    "api/*.js": {
-      "maxDuration": 60
+  "$schema": "https://vercel.sh",
+  "rewrites": [
+    {
+      "source": "/",
+      "destination": "/api/app.js"
     }
-  }
+  ]
 }
